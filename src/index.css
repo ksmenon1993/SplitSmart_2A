@@ -1,0 +1,92 @@
+:root {
+  --bg: #eaf3f1;
+  --surface: #ffffff;
+  --text: #48646a;
+  --text-strong: #12343b;
+  --line: #cfdfdc;
+  --shadow: #d5e4e1;
+  --accent: #ffb627;
+  --accent-alt: #5cc8b0;
+  --danger: #b3261e;
+  --owed: #14703f;
+  --field-line: #7f9a9c;
+
+  color-scheme: light dark;
+  font-family: ui-rounded, system-ui, 'Segoe UI', Roboto, sans-serif;
+  font-size: 100%;
+  line-height: 1.5;
+  color: var(--text);
+  background: var(--bg);
+  -webkit-text-size-adjust: 100%;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0d2126;
+    --surface: #24454d;
+    --text: #a9c0c3;
+    --text-strong: #f0f7f6;
+    --line: #45666d;
+    --shadow: #081a1e;
+    --danger: #ffa69e;
+    --owed: #7fe0ac;
+    --field-line: #6d8d93;
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body,
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+h1,
+h2,
+h3 {
+  color: var(--text-strong);
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+
+h1 {
+  font-size: 1.625rem;
+}
+
+h2 {
+  font-size: 1.125rem;
+}
+
+h3 {
+  font-size: 1rem;
+}
+
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+:focus-visible {
+  outline: 3px solid var(--accent-alt);
+  outline-offset: 2px;
+}

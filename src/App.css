@@ -1,0 +1,322 @@
+/* Mobile first: one full-height column, kept phone-width on larger screens. */
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100dvh;
+  max-width: 30rem;
+  margin-inline: auto;
+  padding: env(safe-area-inset-top) env(safe-area-inset-right)
+    env(safe-area-inset-bottom) env(safe-area-inset-left);
+}
+
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem 1.25rem;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  min-height: 2.75rem;
+  padding: 0;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--text-strong);
+}
+
+.app-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 1rem 1.25rem 2rem;
+}
+
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.centered {
+  margin: auto;
+  text-align: center;
+}
+
+label {
+  display: grid;
+  gap: 0.375rem;
+  font-weight: 600;
+  color: var(--text-strong);
+}
+
+/* 1rem text stops iOS zooming in when a field is focused */
+input,
+select {
+  width: 100%;
+  min-width: 0;
+  min-height: 3rem;
+  padding: 0.5rem 0.875rem;
+  font-size: 1rem;
+  font-weight: 400;
+  color: var(--text-strong);
+  background: var(--surface);
+  border: 1px solid var(--field-line);
+  border-radius: 0.75rem;
+}
+
+input::placeholder {
+  color: var(--text);
+  opacity: 0.8;
+}
+
+input[type='checkbox'],
+input[type='radio'] {
+  flex-shrink: 0;
+  width: 1.25rem;
+  min-height: 1.25rem;
+  margin: 0;
+  accent-color: #1f7a68;
+}
+
+fieldset {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+legend {
+  padding: 0;
+  margin-bottom: 0.375rem;
+  font-weight: 600;
+  color: var(--text-strong);
+}
+
+.button {
+  min-height: 3rem;
+  padding: 0.5rem 1.25rem;
+  font-weight: 700;
+  color: #12343b;
+  background: var(--accent);
+  border-radius: 0.75rem;
+}
+
+.button-quiet {
+  color: var(--text-strong);
+  background: var(--line);
+}
+
+.text-button {
+  align-self: flex-start;
+  min-height: 2.75rem;
+  padding: 0;
+  font-weight: 600;
+  color: var(--text-strong);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.card {
+  padding: 1rem;
+  background: var(--surface);
+  border-radius: 1rem;
+}
+
+.card input {
+  background: var(--bg);
+}
+
+.actions {
+  display: flex;
+  gap: 0.625rem;
+}
+
+.list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  background: var(--surface);
+  border-radius: 1rem;
+  overflow: hidden;
+}
+
+.list li + li {
+  border-top: 1px solid var(--line);
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  width: 100%;
+  min-height: 3.25rem;
+  padding: 0.5rem 1rem;
+  text-align: left;
+  color: var(--text-strong);
+  overflow-wrap: anywhere;
+}
+
+button.row:focus-visible {
+  outline-offset: -3px;
+}
+
+.tag {
+  flex-shrink: 0;
+  font-size: 0.875rem;
+  color: var(--text);
+}
+
+.segments {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.625rem;
+}
+
+.segments label,
+.check {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  min-height: 2.75rem;
+}
+
+.segments label {
+  padding: 0.5rem 0.875rem;
+  background: var(--surface);
+  border: 1px solid var(--field-line);
+  border-radius: 0.75rem;
+}
+
+.check {
+  flex: 1;
+  min-width: 0;
+}
+
+.money {
+  flex-shrink: 0;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: var(--text-strong);
+}
+
+.row .share-input {
+  width: 7.5rem;
+  min-height: 2.75rem;
+  text-align: right;
+  background: var(--bg);
+}
+
+.row small {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 400;
+  color: var(--text);
+}
+
+.big-money {
+  flex-shrink: 0;
+  font-size: 1.5rem;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.3;
+}
+
+.your-balance strong {
+  display: block;
+  font-size: clamp(2.25rem, 13vw, 3.5rem);
+  font-variant-numeric: tabular-nums;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  overflow-wrap: anywhere;
+}
+
+.owed {
+  color: var(--owed);
+}
+
+.owes {
+  color: var(--danger);
+}
+
+.settled {
+  color: var(--text-strong);
+}
+
+.expense {
+  padding: 0.75rem 1rem;
+  overflow-wrap: anywhere;
+}
+
+.expense-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.form-error {
+  color: var(--danger);
+}
+
+.empty-state {
+  margin: auto;
+  padding-bottom: 3rem;
+  text-align: center;
+}
+
+.empty-state .button {
+  margin-top: 1.5rem;
+}
+
+.empty-state h2 {
+  margin-top: 1.5rem;
+  font-size: 1.625rem;
+  font-weight: 700;
+}
+
+.empty-state p {
+  max-width: 20rem;
+  margin: 0.625rem auto 0;
+  text-wrap: pretty;
+}
+
+.empty-art {
+  display: block;
+  width: min(15rem, 70vw);
+  margin-inline: auto;
+}
+
+.art-shadow {
+  fill: var(--shadow);
+}
+
+.art-paper {
+  fill: var(--surface);
+}
+
+.art-line,
+.art-smile {
+  fill: none;
+  stroke-linecap: round;
+}
+
+.art-line {
+  stroke: var(--line);
+  stroke-width: 6;
+}
+
+.art-face {
+  fill: var(--accent);
+}
+
+.art-face-alt {
+  fill: var(--accent-alt);
+}
+
+.art-smile {
+  stroke: #12343b;
+  stroke-width: 2.5;
+}
